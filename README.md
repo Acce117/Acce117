@@ -25,6 +25,7 @@ Passionate about web development both front and back. Always learning, always im
  <!--![][sass]-->
  ![][vite]
  ![][vue]
+ ![][nuxt]
  ![][angular]
 
 ### Backend
@@ -50,6 +51,7 @@ Passionate about web development both front and back. Always learning, always im
 [css]: https://img.shields.io/badge/-CSS-254bdd?&logoColor=white&logo=css3&style=for-the-badge
 [unoCss]: https://img.shields.io/badge/-UnoCSS-151515?style=for-the-badge&logo=unocss
 [vue]: https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D
+[nuxt]: https://img.shields.io/badge/Nuxt-35495E?style=for-the-badge&logo=nuxt&logoColor=4FC08D
 [vite]: https://img.shields.io/badge/-Vite-202050?style=for-the-badge&logo=vite
 [angular]: https://img.shields.io/badge/-Angular-990000?style=for-the-badge&logo=angular
 <!--[sass]: https://img.shields.io/badge/-Sass-927?style=for-the-badge&logoColor=white&logo=sass-->
