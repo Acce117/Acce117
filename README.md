@@ -72,9 +72,19 @@ Passionate about web development both front and back. Always learning, always im
 
 <b>My GitHub Stats</b>
 <br/>
-<a
-                      href="http://www.github.com/Acce117"><img src="https://github-readme-stats.vercel.app/api?username=Acce117&show_icons=true&hide=&count_private=true&title_color=14b8a6&text_color=ffffff&icon_color=facc15&bg_color=22272e&hide_border=true&show_icons=true" alt="Acce117's GitHub stats" /></a><a
-                      href="http://www.github.com/Acce117"><img
-                  src="https://github-readme-streak-stats.herokuapp.com/?user=Acce117&stroke=ffffff&background=22272e&ring=14b8a6&fire=14b8a6&currStreakNum=ffffff&currStreakLabel=14b8a6&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" /></a>
-                  <br/>
-                  <b>Top Repositories</b><div width="100%" align="center"><a href="https://github.com/Acce117/template-back-nest" align="left"><img align="left" width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=Acce117&repo=template-back-nest&title_color=14b8a6&text_color=ffffff&icon_color=facc15&bg_color=22272e&hide_border=true&locale=en" /></a><a href="https://github.com/Acce117/template-front-vue" align="right"><img align="right" width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=Acce117&repo=template-front-vue&title_color=14b8a6&text_color=ffffff&icon_color=facc15&bg_color=22272e&hide_border=true&locale=en" /></a></div><br /><br /><br /><br /><br /><br /><br />
+<a href="http://www.github.com/Acce117">
+ <img src="https://github-readme-stats.vercel.app/apiusername=Acce117&show_icons=true&hide=&count_private=true&title_color=14b8a6&text_color=ffffff&icon_color=facc15&bg_color=22272e&hide_border=true&show_icons=true" alt="Acce117's GitHub stats" />
+</a>
+<a href="http://www.github.com/Acce117">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Acce117&stroke=ffffff&background=22272e&ring=14b8a6&fire=14b8a6&currStreakNum=ffffff&currStreakLabel=14b8a6&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" />
+</a>
+<br/>
+<b>Top Repositories</b>
+<div width="100%" align="center">
+ <a href="https://github.com/Acce117/template-back-nest" align="left">
+  <img align="left" width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=Acce117&repo=template-back-nest&title_color=14b8a6&text_color=ffffff&icon_color=facc15&bg_color=22272e&hide_border=true&locale=en" />
+ </a>
+ <a href="https://github.com/Acce117/template-front-vue" align="right">
+  <img align="right" width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=Acce117&repo=template-front-vue&title_color=14b8a6&text_color=ffffff&icon_color=facc15&bg_color=22272e&hide_border=true&locale=en" />
+ </a>
+</div>
